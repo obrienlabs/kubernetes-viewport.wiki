@@ -4,15 +4,15 @@
 ## Data Model
 * Deployment
 * Region
-* Pod
-** type:
-** attribute:
-** operation:
-* Container (Type: Infra, Sidecar, VNF)
-**
+* Pod (type: Infra, Sidecar, VNF) (attribute: ) (operation: )
+* Container
+
 ## JSON schema
 # API
+
 ## REST API V1
+* GET /deploy
+
 # Deployments
 
 
