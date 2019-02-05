@@ -12,6 +12,7 @@
 
 ## REST API V1
 * GET /deploy
+* GET /deploy/failure/rootcause
 
 # Deployments
 
