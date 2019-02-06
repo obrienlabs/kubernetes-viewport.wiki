@@ -28,6 +28,7 @@ https://hub.docker.com/r/oomk8s/kubernetes-viewport/tags
 `
   636  docker stop kubernetes-viewport
   637  docker image rm oomk8s/kubernetes-viewport
+docker rmi $(docker images -f "dangling=true" -q)
   638  cd ..
   639  mvn clean install -U
   640  cd kubernetes-viewport-docker-root/
