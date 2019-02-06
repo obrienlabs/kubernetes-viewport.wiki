@@ -70,6 +70,13 @@ e27a10675c56: Mounted from library/tomcat
 
 0.0.1: digest: sha256:ca0a202164680c1bdafaa4ecec39316c7715c32deb537b10b1d25de744fa8f24 size: 3048`
 
+# Kubernetes API
+Kubernetes API
+follow https://kubernetes.io/docs/reference/kubectl/jsonpath/
+Take the ~/.kube/config server and token and retrofit a rest call like the curl below
+curl -k -H "Authorization: Bearer $TOKEN" -H 'Accept: application/json' $K8S-server-and-6443-port/api/v1/pods | jq -r .items[0].metadata.name
+heapster-7b48b696fc-67qv6
+
 # triage
 Constructor threw exception; nested exception is java.lang.NoClassDefFoundError: com/fasterxml/jackson/databind/exc/InvalidDefinitionException
 
