@@ -67,3 +67,5 @@ e27a10675c56: Mounted from library/tomcat
 
 # triage
 Constructor threw exception; nested exception is java.lang.NoClassDefFoundError: com/fasterxml/jackson/databind/exc/InvalidDefinitionException
+
+fix: move to <jackson-2-version>2.9.4</jackson-2-version>
