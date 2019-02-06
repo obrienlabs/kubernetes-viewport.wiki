@@ -64,3 +64,6 @@ The push refers to repository [docker.io/oomk8s/kubernetes-viewport]
 e27a10675c56: Mounted from library/tomcat 
 
 0.0.1: digest: sha256:ca0a202164680c1bdafaa4ecec39316c7715c32deb537b10b1d25de744fa8f24 size: 3048`
+
+# triage
+Constructor threw exception; nested exception is java.lang.NoClassDefFoundError: com/fasterxml/jackson/databind/exc/InvalidDefinitionException
