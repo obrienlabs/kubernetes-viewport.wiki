@@ -26,11 +26,15 @@ https://hub.docker.com/r/oomk8s/kubernetes-viewport/tags
 ## Building
 
 `
-mvn clean install -U
-
-cd kubernetes-viewport-docker-root/
-
-./build.sh 
+  636  docker stop kubernetes-viewport
+  637  docker image rm oomk8s/kubernetes-viewport
+  638  cd ..
+  639  mvn clean install -U
+  640  cd kubernetes-viewport-docker-root/
+  641  ./build.sh 
+  642  docker run -d -it --rm --name kubernetes-viewport -p 8888:8080 oomk8s/kubernetes-viewport:latest 
+  643  docker logs -f kubernetes-viewport
+  644  curl http://127.0.0.1:8888/kubernetes-viewport/rest/health/health
 
 mkdir: target: File exists
 
