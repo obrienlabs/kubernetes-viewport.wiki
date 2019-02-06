@@ -20,4 +20,27 @@ Talking with Mike - pull in ELK (elasticsearch logs filtered on the pod - applic
 
 # Deployments
 
+# DevOps
+## Building
 
+`
+mvn clean install -U
+cd kubernetes-viewport-docker-root/
+./build.sh 
+mkdir: target: File exists
+Sending build context to Docker daemon  17.14MB
+Step 1/2 : FROM tomcat:8.0.48-jre8
+ ---> e072422ca96f
+Step 2/2 : COPY target/kubernetes-viewport-*-SNAPSHOT.war /usr/local/tomcat/webapps/kubernetes-viewport.war
+ ---> 0f57337475ba
+Successfully built 0f57337475ba
+Successfully tagged oomk8s/kubernetes-viewport:latest
+oomk8s/kubernetes-viewport   latest              0f57337475ba        Less than a second ago   575MB
+Authenticating with existing credentials...
+Login Succeeded
+The push refers to repository [docker.io/oomk8s/kubernetes-viewport]
+359399d7dec0: Pushed 
+7a5faefa0b46: Mounted from library/tomcat 
+... 
+e27a10675c56: Mounted from library/tomcat 
+0.0.1: digest: sha256:ca0a202164680c1bdafaa4ecec39316c7715c32deb537b10b1d25de744fa8f24 size: 3048`
