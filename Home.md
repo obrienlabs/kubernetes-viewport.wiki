@@ -132,3 +132,14 @@ heapster-7b48b696fc-67qv6
 Constructor threw exception; nested exception is java.lang.NoClassDefFoundError: com/fasterxml/jackson/databind/exc/InvalidDefinitionException
 
 fix: move to <jackson-2-version>2.9.4</jackson-2-version>
+
+# Design Issues
+## DI1: REST call from inside container to Kubernetes API
+`kubectl exec -it kubernetes-viewport-kubernetes-viewport-67f955ff67-q6mg4 -n onap bash -c kubernetes-viewport
+
+root@kubernetes-viewport-kubernetes-viewport-67f955ff67-q6mg4:/usr/local/tomcat# curl -k -H "Authorization: Bearer QmFzaWMgUVV...dGFrNHhNdz09" -H 'Accept: application/json' https://ons.onap.info:8880/r/projects/1a7/kubernetes:6443/api/v1/pods
+
+.....
+"image": "nexus3.onap.org:10001/adfinissygroup/k8s-mariadb-galera-centos:v002",
+
+`
