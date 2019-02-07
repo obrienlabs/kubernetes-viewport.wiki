@@ -18,13 +18,22 @@ Code developed over the years for the Heartrate iOS app backend/js/canvas code i
 
 `sudo helm delete kubernetes-viewport --purge`
 
-`sudo vi kubernetes-viewport/charts/kubernetes-viewport/values.yaml `
-
 `sudo make all`
 
 `sudo helm install local/kubernetes-viewport -n kubernetes-viewport --namespace onap --set kubernetes-viewport.enabled=true`
 
 `kubectl get pods --all-namespaces`
+
+`onap          kubernetes-viewport-kubernetes-viewport-67f955ff67-q6mg4   2/2       Running   0          1m`
+
+`ubuntu@ip-172-31-30-96:~/_ons/kubernetes-viewport/kubernetes-viewport-chart$ kubectl get services --all-namespaces`
+`NAMESPACE     NAME                   TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE`
+`onap          kubernetes-viewport    NodePort    10.43.252.115   <none>        8080:30511/TCP   2m`
+
+`ubuntu@ip-172-31-30-96:~/_ons/kubernetes-viewport/kubernetes-viewport-chart$ curl http://127.0.0.1:30511/kubernetes-viewport/rest/health/health`
+
+`true`
+
 
 
 # Use Cases
@@ -55,16 +64,17 @@ https://hub.docker.com/r/oomk8s/kubernetes-viewport/tags
 ## Building
 
 `
-  636  docker stop kubernetes-viewport
-  637  docker image rm oomk8s/kubernetes-viewport
+  # docker only for testing - use kubernetes chart for staging
+  docker stop kubernetes-viewport
+  docker image rm oomk8s/kubernetes-viewport
 docker rmi $(docker images -f "dangling=true" -q)
-  638  cd ..
-  639  mvn clean install -U
-  640  cd kubernetes-viewport-docker-root/
-  641  ./build.sh 
-  642  docker run -d -it --rm --name kubernetes-viewport -p 8888:8080 oomk8s/kubernetes-viewport:latest 
-  643  docker logs -f kubernetes-viewport
-  644  curl http://127.0.0.1:8888/kubernetes-viewport/rest/health/health
+  cd ..
+  sudo mvn clean install -U
+  cd kubernetes-viewport-docker-root/
+  ./build.sh 
+  sudo docker run -d -it --rm --name kubernetes-viewport -p 8888:8080 oomk8s/kubernetes-viewport:latest 
+  docker logs -f kubernetes-viewport
+  curl http://127.0.0.1:8888/kubernetes-viewport/rest/health/health
 
 mkdir: target: File exists
 
