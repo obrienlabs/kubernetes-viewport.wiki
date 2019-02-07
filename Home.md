@@ -62,6 +62,7 @@ Talking with Mike - pull in ELK (elasticsearch logs filtered on the pod - applic
 
 
 ## REST API V1
+* subset of [https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.11/#-strong-read-operations-pod-v1-core-strong-](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.11/#-strong-read-operations-pod-v1-core-strong-)
 * GET /deploy/pods
 * GET /deploy/failure/rootcause
 
