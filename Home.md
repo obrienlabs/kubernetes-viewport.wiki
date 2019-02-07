@@ -14,6 +14,8 @@ Code developed over the years for the Heartrate iOS app backend/js/canvas code i
   https://github.com/obrienlabs/biometric
 
 
+sudo git clone git@github.com:obrienlabs/kubernetes-viewport.git
+
 # Use Cases
 ## UC1: deployment status
 format can be prefiltered in gui format for consumption by a JS canvas front end for example or a LatLong Google Maps object
