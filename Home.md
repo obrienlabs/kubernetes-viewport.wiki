@@ -14,9 +14,12 @@ Code developed over the years for the Heartrate iOS app backend/js/canvas code i
   https://github.com/obrienlabs/biometric
 
 
-sudo git clone git@github.com:obrienlabs/kubernetes-viewport.git
-sudo make all
-sudo helm install local/kubernetes-viewport -n kubernetes-viewport --namespace onap --set kubernetes-viewport.enabled=true
+`sudo git clone git@github.com:obrienlabs/kubernetes-viewport.git`
+`sudo helm delete kubernetes-viewport --purge`
+`sudo vi kubernetes-viewport/charts/kubernetes-viewport/values.yaml `
+`sudo make all`
+`sudo helm install local/kubernetes-viewport -n kubernetes-viewport --namespace onap --set kubernetes-viewport.enabled=true`
+`kubectl get pods --all-namespaces`
 
 # Use Cases
 ## UC1: deployment status
