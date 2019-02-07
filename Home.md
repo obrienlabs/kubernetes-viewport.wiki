@@ -1,4 +1,5 @@
 # Project
+
 A conglomeration of helm/chart code from ONAP (Bell and Amdocs)
 
   https://git.onap.org/oom/tree/kubernetes/onap
@@ -13,7 +14,11 @@ Code developed over the years for the Heartrate iOS app backend/js/canvas code i
 
   https://github.com/obrienlabs/biometric
 
+# scope
+This project uses REST calls to the kubernetes API from inside a container running on the same cluster.
+The war has the capability to run an external Process (a sh script) directly on the host - only if it is run as a native java process directly on the host - not in a docker container under k8s.
 
+# deployment
 
 `sudo git clone git@github.com:obrienlabs/kubernetes-viewport.git`
 
