@@ -15,6 +15,8 @@ Code developed over the years for the Heartrate iOS app backend/js/canvas code i
 
 
 sudo git clone git@github.com:obrienlabs/kubernetes-viewport.git
+sudo make all
+sudo helm install local/kubernetes-viewport -n kubernetes-viewport --namespace onap --set kubernetes-viewport.enabled=true
 
 # Use Cases
 ## UC1: deployment status
