@@ -14,6 +14,7 @@ Code developed over the years for the Heartrate iOS app backend/js/canvas code i
   https://github.com/obrienlabs/biometric
 
 
+
 `sudo git clone git@github.com:obrienlabs/kubernetes-viewport.git`
 
 `sudo helm delete kubernetes-viewport --purge`
@@ -51,9 +52,12 @@ Talking with Mike - pull in ELK (elasticsearch logs filtered on the pod - applic
 
 ## JSON schema
 # API
+## servers
+* [http://ons.onap.info:30511/kubernetes-viewport/rest/health/health](http://ons.onap.info:30511/kubernetes-viewport/rest/health/health)
+
 
 ## REST API V1
-* GET /deploy
+* GET /deploy/pods
 * GET /deploy/failure/rootcause
 
 # Deployments
@@ -110,6 +114,8 @@ e27a10675c56: Mounted from library/tomcat
 0.0.1: digest: sha256:ca0a202164680c1bdafaa4ecec39316c7715c32deb537b10b1d25de744fa8f24 size: 3048`
 
 # Kubernetes API
+
+
 Kubernetes API
 follow https://kubernetes.io/docs/reference/kubectl/jsonpath/
 Take the ~/.kube/config server and token and retrofit a rest call like the curl below
