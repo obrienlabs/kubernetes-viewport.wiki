@@ -1,0 +1,47 @@
+# Info specific to ONS 
+https://events.linuxfoundation.org/events/open-networking-summit-north-america-2019/attend/
+
+# setup scripts
+https://wiki.onap.org/display/DW/Cloud+Native+Deployment
+# ssh keys
+onap_rsa and onap_rsa.pub
+# security groups
+all 0.0.0.0/0 open in/out
+# rbac
+for rancher/k8s dashboards - I need to immediately register with github oauth as the VPC is public - I should be able to add your github account
+# IP/DNS access
+use the EIP to setup rancher, otherwise you can use the domain name
+
+onap.cloud = azure
+
+ons.zone = aws
+
+onap.info = windriver (private ips)
+
+
+# AWS systems - ons.zone
+setup: https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-AmazonAWS
+and
+https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-Scriptedundercloud(Helm/Kubernetes/Docker)andONAPinstall-clustered
+
+Self serve if you need a console account.  Try to use the us-east-2 ohio DC and use the spot market (to get 85% off) - use R4 instances to avoid market fluctuations - cost is $10/day for a 128g level VM/set-of-VMs with 160G EBS volume.
+You cannot reboot spot VMs - you will loose them, create an AMI for backup
+
+
+## Long Duration cluster
+ubuntu@master0-13.ons.zone, rancher 1.6.25, cluster (master0.ons.zone is the host), NFS=EFS
+
+
+# Azure Systems - onap.cloud
+Jumpbox/AZ cli = ubuntu@onap-dmz.onap.cloud
+
+setup: https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-Scriptedundercloud(Helm/Kubernetes/Docker)andONAPinstall-SingleVM
+
+This account is managed by Dan - you can get a SSO account - we look to have about 1024G ram for each DC - cost per 128G vm is close to $60/day
+
+If the k8s cluster is down after 2 weeks - reboot the VM
+
+## Long Duration single VMs
+ubuntu@ons0.onap.cloud, 137.116.80.67, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!,single 256g vm - no NFS, 500G HD
+
+ubuntu@ons1.onap.cloud, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
