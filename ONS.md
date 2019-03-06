@@ -31,6 +31,14 @@ You cannot reboot spot VMs - you will loose them, create an AMI for backup
 ## Long Duration cluster
 ubuntu@master0-13.ons.zone, rancher 1.6.25, cluster (master0.ons.zone is the host), NFS=EFS
 
+##Master (Ami'd)
+http://master.ons.zone:8880
+
+##slaves
+Using 32g/4cpu R4.xlarge nodes (the 16vms are too slow) - 
+
+##EFS/NFS
+
 
 # Azure Systems - onap.cloud
 Jumpbox/AZ cli = ubuntu@onap-dmz.onap.cloud
