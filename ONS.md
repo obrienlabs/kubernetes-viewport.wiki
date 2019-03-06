@@ -8,7 +8,7 @@ onap_rsa and onap_rsa.pub
 # security groups
 all 0.0.0.0/0 open in/out
 # rbac
-for rancher/k8s dashboards - I need to immediately register with github oauth as the VPC is public - I should be able to add your github account
+for rancher/k8s dashboards - I need to immediately register with github oauth as the VPC is public (to avoid the RU cryptominers that arrive within 24h to exploit the k8s 10249-10255 ports) - I should be able to add your github account
 # IP/DNS access
 use the EIP to setup rancher, otherwise you can use the domain name
 
@@ -42,6 +42,7 @@ This account is managed by Dan - you can get a SSO account - we look to have abo
 If the k8s cluster is down after 2 weeks - reboot the VM
 
 ## Long Duration single VMs
+Note: these have the onap template manually modified to accept >110 pods
 ubuntu@ons0.onap.cloud, 137.116.80.67, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!,single 256g vm - no NFS, 500G HD
 
 ubuntu@ons1.onap.cloud, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
