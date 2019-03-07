@@ -58,3 +58,11 @@ http://ons0.onap.cloud:8880
 ubuntu@ons1.onap.cloud, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
 
 http://ons1.onap.cloud:8880
+
+# deploying ONAP pods
+follow
+https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-Scriptedundercloud(Helm/Kubernetes/Docker)andONAPinstall-SingleVM
+
+edit your dev0.yaml first with all SO parameters - turn off all the enabled flags if your are running a managed deploy (-f true)
+
+sudo nohup ./cd.sh -b 3.0.1-ONAP -e onap -p false -n nexus3.onap.info:10001 -f true -s 300 -c true -d false -w false -r false
