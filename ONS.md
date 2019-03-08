@@ -92,5 +92,7 @@ sudo nohup ./cd.sh -b 3.0.1-ONAP -e onap -p false -n nexus3.onap.info:10001 -f t
 
 # 20190308: rebuilding zones
 aws.ons.zone
+
 azure0.ons.zone
+
 azure1.ons.zone
