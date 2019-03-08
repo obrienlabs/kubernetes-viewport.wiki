@@ -43,13 +43,21 @@ Using 32g/4cpu R4.xlarge nodes (the 16vms are too slow) -
 Let me know when you are using the cluster - for now I am turning down 4 of the 6 nodes to save.  
 
 `ubuntu@ip-172-31-4-133:~$ kubectl top nodes
+
 NAME                                          CPU(cores)   CPU%      MEMORY(bytes)   MEMORY%   
-ip-172-31-0-109.us-east-2.compute.internal    1880m        47%       18697Mi         61%       
-ip-172-31-29-55.us-east-2.compute.internal    2098m        52%       25976Mi         84%       
-ip-172-31-31-78.us-east-2.compute.internal    2820m        70%       18056Mi         59%       
-ip-172-31-34-192.us-east-2.compute.internal   3847m        96%       17626Mi         57%       
-ip-172-31-42-189.us-east-2.compute.internal   980m         24%       24008Mi         78%       
-ip-172-31-7-225.us-east-2.compute.internal    2837m        70%       21985Mi         71%     
+
+ip-172-31-0-109.us-east-2.compute.internal    1880m        47%       18697Mi         61%    
+   
+ip-172-31-29-55.us-east-2.compute.internal    2098m        52%       25976Mi         84%    
+   
+ip-172-31-31-78.us-east-2.compute.internal    2820m        70%       18056Mi         59%   
+    
+ip-172-31-34-192.us-east-2.compute.internal   3847m        96%       17626Mi         57%  
+     
+ip-172-31-42-189.us-east-2.compute.internal   980m         24%       24008Mi         78%  
+     
+ip-172-31-7-225.us-east-2.compute.internal    2837m        70%       21985Mi         71% 
+    
 `
 
 
