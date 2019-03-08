@@ -76,9 +76,9 @@ ubuntu@ons0.onap.cloud, 137.116.80.67, rancher 1.6.25/casablanca 3.0.1-ONAP tag,
 
 http://ons0.onap.cloud:8880
 
-ubuntu@ons1.onap.cloud, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
+ubuntu@azure1.ons.zone, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
 
-http://ons1.onap.cloud:8880
+http://azure1.ons.zone:8880
 
 
 # deploying ONAP pods
