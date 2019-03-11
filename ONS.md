@@ -61,7 +61,7 @@ ip-172-31-7-225.us-east-2.compute.internal    2837m        70%       21985Mi    
 `
 
 
-# Azure Systems - onap.cloud
+# Azure Systems - ons.zone
 Jumpbox/AZ cli = ubuntu@onap-dmz.onap.cloud
 
 setup: https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-Scriptedundercloud(Helm/Kubernetes/Docker)andONAPinstall-SingleVM
@@ -74,11 +74,12 @@ If the k8s cluster is down after 2 weeks - reboot the VM
 Note: these have the onap template manually modified to accept >110 pods
 ubuntu@ons0.onap.cloud, 137.116.80.67, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!,single 256g vm - no NFS, 500G HD
 
-http://ons0.onap.cloud:8880
+in construction 20190311
+http://azure0.ons.zone:8880
 
-ubuntu@azure1.ons.zone, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
-
+UP OK
 http://azure1.ons.zone:8880
+ubuntu@azure1.ons.zone, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
 
 
 # deploying ONAP pods
