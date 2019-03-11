@@ -9,6 +9,8 @@ onap_rsa and onap_rsa.pub
 all 0.0.0.0/0 open in/out
 # rbac
 for rancher/k8s dashboards - I need to immediately register with github oauth as the VPC is public (to avoid the RU cryptominers that arrive within 24h to exploit the k8s 10249-10255 ports) - I should be able to add your github account
+
+changed to user: o****m pass: a************s
 # IP/DNS access
 use the EIP to setup rancher, otherwise you can use the domain name
 
