@@ -77,7 +77,7 @@ ubuntu@ons0.onap.cloud, 137.116.80.67, rancher 1.6.25/casablanca 3.0.1-ONAP tag,
 in construction 20190311
 http://azure0.ons.zone:8880
 
-UP OK
+UP OK - owned by Glen
 http://azure1.ons.zone:8880
 ubuntu@azure1.ons.zone, 52.167.128.66, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!, single 256g vm - no NFS, 500G HD
 
