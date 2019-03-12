@@ -22,6 +22,8 @@ onap.info = windriver (private ips)
 
 
 # AWS systems - ons.zone
+Azure VMs are full price and rebootable - AWS VMs are spot and not rebootable (can be AMI'd to save state)
+
 setup: https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-AmazonAWS
 and
 https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-Scriptedundercloud(Helm/Kubernetes/Docker)andONAPinstall-clustered
@@ -64,6 +66,8 @@ ip-172-31-7-225.us-east-2.compute.internal    2837m        70%       21985Mi    
 
 
 # Azure Systems - ons.zone
+Azure VMs are full price and rebootable - AWS VMs are spot and not rebootable (can be AMI'd to save state)
+
 Jumpbox/AZ cli = ubuntu@onap-dmz.onap.cloud
 
 setup: https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-Scriptedundercloud(Helm/Kubernetes/Docker)andONAPinstall-SingleVM
@@ -76,8 +80,9 @@ If the k8s cluster is down after 2 weeks - reboot the VM
 Note: these have the onap template manually modified to accept >110 pods
 ubuntu@ons0.onap.cloud, 137.116.80.67, rancher 1.6.25/casablanca 3.0.1-ONAP tag, no SO openstack config!,single 256g vm - no NFS, 500G HD
 
-in construction 20190311
+UP OK
 http://azure0.ons.zone:8880
+ubuntu@azure0.ons.zone
 
 UP OK - owned by Glen
 http://azure1.ons.zone:8880
@@ -91,11 +96,3 @@ https://wiki.onap.org/display/DW/Cloud+Native+Deployment#CloudNativeDeployment-S
 edit your dev0.yaml first with all SO parameters - turn off all the enabled flags if your are running a managed deploy (-f true)
 
 sudo nohup ./cd.sh -b 3.0.1-ONAP -e onap -p false -n nexus3.onap.info:10001 -f true -s 300 -c true -d false -w false -r false
-
-
-# 20190308: rebuilding zones
-aws.ons.zone
-
-azure0.ons.zone
-
-azure1.ons.zone
